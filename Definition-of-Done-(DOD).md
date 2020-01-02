@@ -1,4 +1,3 @@
-Welcome to the insights-operator-cli wiki!
 ## A deliverable is to be considered “done” when:
 
 1. The feature/bug fix implemented - code is complete, documented and checked in 
