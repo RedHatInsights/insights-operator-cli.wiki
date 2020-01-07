@@ -7,4 +7,3 @@
 1. Acceptance criteria are verified and fulfilled 
 1. Code merged in the main branch and running in Prod-preview 
 1. User docs completed, reviewed and published 
-1. Code deployed in Production  
